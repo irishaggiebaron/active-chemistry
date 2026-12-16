@@ -8026,39 +8026,39 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "8.9",
   "title": "Mass-mass relationships in chemical reactions",
-  "body": " Mass-mass relationships in chemical reactions  oxygen gas), we don’t get a mass of of water; we get about of water! Don’t the coefficients from the balanced reaction mean that for every of hydrogen gas, we should get of water?! No. The coefficients only apply when we’re counting things (numbers of molecules or moles of molecules); they do NOT apply to mass. Why not? The reason is that different molecules have different masses. We can illustrate this with a relatable example:  For the reaction, , if each tire weighs 40 pounds, would you expect the car to weigh only 160 pounds? No. The reason is that the car frame adds mass. The car will have the mass of those tires, but also extra mass from the frame. Similarly, water has added mass from oxygen and thus the of hydrogen gas end up producing a larger mass of water.  The previous section allows us to determine the number of moles of product that can be produced in a chemical reaction if we are given the number of moles of reactants. In a laboratory setting, we don’t have any tool that allows us to measure the number of moles of a reactant directly. Instead, we are able to determine the amount of reactants and products by measuring their mass. As we learned in the last lesson, we can easily convert between grams and moles using the molar mass of a substance. So if we are given a certain number of grams of reactant, we can determine the number of moles of that reactant. We can then convert that number of moles to moles of product using the balanced chemical reaction and the mole-mole conversion factor. Finally, we can convert between the number of moles of product and the number of grams of product by using the molar mass of that product. This procedure is summarized in the diagram below:   Flow chart for solving reaction stoichiometry problems   A flow chart that shows how to convert from grams of one chemical to grams of another using molar mass and mole-mole conversion factors     Exercise 3    For the reaction shown below, if you have of and an unlimited amount of oxygen gas, how many grams of sulfur trioxide could you theoretically form?     For the reaction shown below, if you have of and an unlimited amount of oxygen gas, how many grams of sulfur trioxide could you theoretically form?  of sulfur trioxide      For the reaction shown above, how many grams of oxygen gas would be required to react with of ?           For the reaction of potassium hydroxide with iron (II) chloride, how many grams of iron (II) hydroxide could form from of potassium hydroxide and an unlimited amount of iron (II) chloride?    For the reaction of potassium hydroxide with iron (II) chloride, how many grams of iron (II) hydroxide could form from of potassium hydroxide and an unlimited amount of iron (II) chloride?        For the reaction in #3, how many grams of iron (II) hydroxide could form from of potassium hydroxide and an unlimited amount of iron (II) chloride?    For the reaction in #3, how many grams of iron (II) hydroxide could form from of potassium hydroxide and an unlimited amount of iron (II) chloride?     "
+  "body": " Mass-mass relationships in chemical reactions  In a chemical reaction, it is often surprising to students that the mass of the reactants does not match up with the mass of the products. The law of conservation of mass states that the total mass of all of the reactants must equal the mass of all of the products, but the masses of individual reactants or products often differ. For instance, in the reaction if we start with 2 grams of hydrogen gas (and excess oxygen gas), we don’t get a mass of of water; we get about of water!  Don't the coefficients from the balanced reaction mean that for every of hydrogen gas, we should get of water?! NO! The coefficients only apply when we're counting things (numbers of molecules or moles of molecules); they do NOT apply to mass. Why not? The reason is that different molecules have different masses. We can illustrate this with a relatable example:  For the reaction, , if each tire weighs 40 pounds, would you expect the car to weigh only 160 pounds? No. The reason is that the car frame adds mass. The car will have the mass of those tires, but also extra mass from the frame. Similarly, water has added mass from oxygen and thus the of hydrogen gas end up producing a larger mass of water.  The previous section allows us to determine the number of moles of product that can be produced in a chemical reaction if we are given the number of moles of reactants. In a laboratory setting, we don't have any tool that allows us to measure the number of moles of a reactant directly. Instead, we are able to determine the amount of reactants and products by measuring their mass. As we learned in the last lesson, we can easily convert between grams and moles using the molar mass of a substance. So if we are given a certain number of grams of reactant, we can determine the number of moles of that reactant. We can then convert that number of moles to moles of product using the balanced chemical reaction and the mole-mole conversion factor. Finally, we can convert between the number of moles of product and the number of grams of product by using the molar mass of that product. This procedure is summarized in the diagram below:   Flow chart for solving reaction stoichiometry problems   A flow chart that shows how to convert from grams of one chemical to grams of another using molar mass and mole-mole conversion factors     Exercises    For the reaction shown below, if you have of and an unlimited amount of oxygen gas, how many grams of sulfur trioxide could you theoretically form?     For the reaction shown below, if you have of and an unlimited amount of oxygen gas, how many grams of sulfur trioxide could you theoretically form?  of sulfur trioxide      For the reaction shown above, how many grams of oxygen gas would be required to react with of ?           For the reaction of potassium hydroxide with iron (II) chloride, how many grams of iron (II) hydroxide could form from of potassium hydroxide and an unlimited amount of iron (II) chloride?    For the reaction of potassium hydroxide with iron (II) chloride, how many grams of iron (II) hydroxide could form from of potassium hydroxide and an unlimited amount of iron (II) chloride?        For the reaction in #3, how many grams of iron (II) hydroxide could form from of potassium hydroxide and an unlimited amount of iron (II) chloride?    For the reaction in #3, how many grams of iron (II) hydroxide could form from of potassium hydroxide and an unlimited amount of iron (II) chloride?     "
 },
 {
-  "id": "sec-rxns7-6-2",
+  "id": "sec-rxns7-7-2",
   "level": "2",
-  "url": "sec-rxns7.html#sec-rxns7-6-2",
+  "url": "sec-rxns7.html#sec-rxns7-7-2",
   "type": "Exercise",
   "number": "8.9.1",
   "title": "",
   "body": "  For the reaction shown below, if you have of and an unlimited amount of oxygen gas, how many grams of sulfur trioxide could you theoretically form?     For the reaction shown below, if you have of and an unlimited amount of oxygen gas, how many grams of sulfur trioxide could you theoretically form?  of sulfur trioxide   "
 },
 {
-  "id": "sec-rxns7-6-3",
+  "id": "sec-rxns7-7-3",
   "level": "2",
-  "url": "sec-rxns7.html#sec-rxns7-6-3",
+  "url": "sec-rxns7.html#sec-rxns7-7-3",
   "type": "Exercise",
   "number": "8.9.2",
   "title": "",
   "body": "  For the reaction shown above, how many grams of oxygen gas would be required to react with of ?        "
 },
 {
-  "id": "sec-rxns7-6-4",
+  "id": "sec-rxns7-7-4",
   "level": "2",
-  "url": "sec-rxns7.html#sec-rxns7-6-4",
+  "url": "sec-rxns7.html#sec-rxns7-7-4",
   "type": "Exercise",
   "number": "8.9.3",
   "title": "",
   "body": "  For the reaction of potassium hydroxide with iron (II) chloride, how many grams of iron (II) hydroxide could form from of potassium hydroxide and an unlimited amount of iron (II) chloride?    For the reaction of potassium hydroxide with iron (II) chloride, how many grams of iron (II) hydroxide could form from of potassium hydroxide and an unlimited amount of iron (II) chloride?     "
 },
 {
-  "id": "sec-rxns7-6-5",
+  "id": "sec-rxns7-7-5",
   "level": "2",
-  "url": "sec-rxns7.html#sec-rxns7-6-5",
+  "url": "sec-rxns7.html#sec-rxns7-7-5",
   "type": "Exercise",
   "number": "8.9.4",
   "title": "",
