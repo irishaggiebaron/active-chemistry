@@ -45,6 +45,13 @@
 		of grams of product by using the molar mass of that product.
 		This procedure is summarized in the diagram below:
 	</p>
+
+	<assemblage>
+		<title>Flow chart for solving reaction stoichiometry problems</title>
+			<image source="stoichiometry_conversion_flowchart_no_gases.svg">
+		<shortdescription>A flow chart that shows how to convert from grams of one chemical to grams of another using molar mass and mole-mole conversion factors</shortdescription>
+	</image>
+	</assemblage>
 	<exercises>
 		<title>Exercise 3</title>
 
