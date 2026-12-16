@@ -4362,8 +4362,8 @@ var ptx_lunr_docs = [
   "url": "sec-nuclear5.html",
   "type": "Section",
   "number": "5.5",
-  "title": "Radiation Safety",
-  "body": " Radiation Safety   Summary:      Ways that we can safely with radioactive materials    Minimize the amount of material    Minimize the amount of time    Increase the distance between the user and the material    Inverse square law      Use appropriate shielding to block the radiation       Radiation can pose safety risks to humans, but careful use can minimize health impacts. The source identifies four considerations for limiting exposure:    Amount of radiation used    Time    Distance    Shielding    Whenever radioactive materials or other radiation sources are used, the least amount possible should be used. Lower amounts of radioactive material reduce total exposure and the amount of possible damage. Biological damage can also be reduced by spending the minimum amount of time near a radiation source.  Distance is another important consideration. Radiation intensity decreases with the square of the increase in distance from the source. A person standing 2 m from a source would receive one-fourth the exposure received at 1 m because the same radiation is spread over a larger area. This relationship is described by the inverse square law:     Here, and are the radiation intensities at distances and , respectively.   Radiation shielding needs    Alpha particles  Beta particles  Gamma rays  Neutrons    Paper or skin  Aluminum or plexiglass  Lead  Thick concrete or water     Different forms of radiation require different shielding. In general, larger and more highly charged particles require less shielding. Alpha particles can be blocked by a sheet of paper or by the outer layer of skin. Beta particles can be shielded by about a centimeter of aluminum, plastic, or plexiglass. Gamma rays are much more difficult to shield and often require lead. Neutrons can require even more shielding, often only being stopped by thick concrete or a large amount of water.   Servant of God who contributed significantly to our understanding of the biological effects of radiation     Exercises:    List the four ways that we can help lessen our exposure to radiation when working with radioactive materials.    Use as little as needed, minimize the time of exposure, use appropriate shielding, and work at the maximum distance possible.      What type of radiation is the easiest to block with shielding? Which types are the hardest to block?    Easiest: alpha. Hardest: neutrons and gamma rays.      How do the mass and charge of radiation relate to how easy it is to block that type of radiation?    The more mass and charge the radiation has, the easier it is to block. Radiation with low mass and no charge is difficult to block.      A person would be exposed to 4.0 mGy of radiation at 10.0 m from a radiation source. How much radiation would they be exposed to at:     20.0 m    1.0 mGy      100. m    0.040 mGy      2.5 m    64 mGy       Rearrange to solve for .           A worker needs to keep radiation exposure below 5.0 mGy. If the worker would be exposed to 15 mGy at a distance of 2.5 m, what is the closest distance the worker can be to the radiation source without exceeding the maximum dose?    4.3 m     "
+  "title": "Radiation damage",
+  "body": " Radiation damage   Summary:      Exercises:   "
 },
 {
   "id": "sec-nuclear5-2",
@@ -4375,94 +4375,13 @@ var ptx_lunr_docs = [
   "body": "Summary: "
 },
 {
-  "id": "sec-nuclear5-10",
-  "level": "2",
-  "url": "sec-nuclear5.html#sec-nuclear5-10",
-  "type": "Table",
-  "number": "5.5.1",
-  "title": "Radiation shielding needs",
-  "body": " Radiation shielding needs    Alpha particles  Beta particles  Gamma rays  Neutrons    Paper or skin  Aluminum or plexiglass  Lead  Thick concrete or water    "
-},
-{
-  "id": "sec-nuclear5-13-2",
-  "level": "2",
-  "url": "sec-nuclear5.html#sec-nuclear5-13-2",
-  "type": "Exercise",
-  "number": "5.5.1",
-  "title": "",
-  "body": "  List the four ways that we can help lessen our exposure to radiation when working with radioactive materials.    Use as little as needed, minimize the time of exposure, use appropriate shielding, and work at the maximum distance possible.   "
-},
-{
-  "id": "sec-nuclear5-13-3",
-  "level": "2",
-  "url": "sec-nuclear5.html#sec-nuclear5-13-3",
-  "type": "Exercise",
-  "number": "5.5.2",
-  "title": "",
-  "body": "  What type of radiation is the easiest to block with shielding? Which types are the hardest to block?    Easiest: alpha. Hardest: neutrons and gamma rays.   "
-},
-{
-  "id": "sec-nuclear5-13-4",
-  "level": "2",
-  "url": "sec-nuclear5.html#sec-nuclear5-13-4",
-  "type": "Exercise",
-  "number": "5.5.3",
-  "title": "",
-  "body": "  How do the mass and charge of radiation relate to how easy it is to block that type of radiation?    The more mass and charge the radiation has, the easier it is to block. Radiation with low mass and no charge is difficult to block.   "
-},
-{
-  "id": "sec-nuclear5-13-5-2",
-  "level": "2",
-  "url": "sec-nuclear5.html#sec-nuclear5-13-5-2",
-  "type": "Exercise",
-  "number": "5.5.4",
-  "title": "",
-  "body": "  20.0 m    1.0 mGy   "
-},
-{
-  "id": "sec-nuclear5-13-5-3",
-  "level": "2",
-  "url": "sec-nuclear5.html#sec-nuclear5-13-5-3",
-  "type": "Exercise",
-  "number": "5.5.5",
-  "title": "",
-  "body": "  100. m    0.040 mGy   "
-},
-{
-  "id": "sec-nuclear5-13-5-4",
-  "level": "2",
-  "url": "sec-nuclear5.html#sec-nuclear5-13-5-4",
-  "type": "Exercise",
-  "number": "5.5.6",
-  "title": "",
-  "body": "  2.5 m    64 mGy   "
-},
-{
-  "id": "sec-nuclear5-13-6",
-  "level": "2",
-  "url": "sec-nuclear5.html#sec-nuclear5-13-6",
-  "type": "Exercise",
-  "number": "5.5.7",
-  "title": "",
-  "body": "  Rearrange to solve for .        "
-},
-{
-  "id": "sec-nuclear5-13-7",
-  "level": "2",
-  "url": "sec-nuclear5.html#sec-nuclear5-13-7",
-  "type": "Exercise",
-  "number": "5.5.8",
-  "title": "",
-  "body": "  A worker needs to keep radiation exposure below 5.0 mGy. If the worker would be exposed to 15 mGy at a distance of 2.5 m, what is the closest distance the worker can be to the radiation source without exceeding the maximum dose?    4.3 m   "
-},
-{
   "id": "sec-nuclear6",
   "level": "1",
   "url": "sec-nuclear6.html",
   "type": "Section",
   "number": "5.6",
-  "title": "Half-life of Radioisotopes",
-  "body": " Half-life of Radioisotopes   Summary:      Meaning of a half-life    Every half life, the amount of radioactive material decreases by a factor of     Amount of radioactivity remaining after a certain time can be calculated using the half-life formula       Radioactive isotopes decay in a random fashion. As they decay, atoms in the sample change and the sample gradually loses its radioactive properties because less of the original radioactive isotope remains. We measure the decay rate of radioactive isotopes using half lives . One half-life is the amount of time required for the decay rate of a substance to decrease by a factor of one-half.  After one half-life, one-half of the original isotope remains. After a second half-life, one-half of one-half remains, or one-fourth. After each subsequent half-life, the amount of original radioactive isotope decreases by one-half again. The amount of radioactive isotope or its decay rate after a given time can be calculated with:     In this formula, is the decay rate or amount of isotope at time , is the original rate or amount, is the elapsed time, and is the half-life of the isotope.  For example, if we begin with 17 mCi of radioactive material with a half-life of 8 days and 30 days pass, the calculation is mCi. Half-lives can range from seconds or minutes to thousands of years. Isotopes used clinically generally have short half-lives, on the order of days or weeks, because they decay quickly and can produce a useful radiation dose with less material.   The problem of nuclear waste  Nuclear power plants in the United States produce a large amount of nuclear waste. This nuclear waste has half-life values of thousands of years. This creates a massive safety and storage problem. But what if that didn't have to be the case? Could we use nuclear power and do a better job taking care of creation?     Exercises:    What fraction of the original radioactivity remains in a sample after...     1 half-life?           2 half-lives?           7 half-lives?            After 4 half-lives, what percentage of the original radioactive material will remain? Round to 3 significant figures.           If 28.5 mg of radioactive material with a half-life of 17 days is allowed to decay for 8 days, how much will remain? Round to 3 significant figures.    20.6 mg       Bq of radioactive material is purchased. It has a half-life of 23 hours. After exactly 7 days, how much radioactive material will remain? Round to 2 significant figures.     Bq      A lab orders 16 mCi of radioactive material. After 8 days, 2.0 mCi remains. What is the half-life of the material? Round to the nearest tenth of a day.    2.7 days     "
+  "title": "Radiation Safety",
+  "body": " Radiation Safety   Summary:      Ways that we can safely with radioactive materials    Minimize the amount of material    Minimize the amount of time    Increase the distance between the user and the material    Inverse square law      Use appropriate shielding to block the radiation       Radiation can pose safety risks to humans, but careful use can minimize health impacts. The source identifies four considerations for limiting exposure:    Amount of radiation used    Time    Distance    Shielding    Whenever radioactive materials or other radiation sources are used, the least amount possible should be used. Lower amounts of radioactive material reduce total exposure and the amount of possible damage. Biological damage can also be reduced by spending the minimum amount of time near a radiation source.  Distance is another important consideration. Radiation intensity decreases with the square of the increase in distance from the source. A person standing 2 m from a source would receive one-fourth the exposure received at 1 m because the same radiation is spread over a larger area. This relationship is described by the inverse square law:     Here, and are the radiation intensities at distances and , respectively.   Radiation shielding needs    Alpha particles  Beta particles  Gamma rays  Neutrons    Paper or skin  Aluminum or plexiglass  Lead  Thick concrete or water     Different forms of radiation require different shielding. In general, larger and more highly charged particles require less shielding. Alpha particles can be blocked by a sheet of paper or by the outer layer of skin. Beta particles can be shielded by about a centimeter of aluminum, plastic, or plexiglass. Gamma rays are much more difficult to shield and often require lead. Neutrons can require even more shielding, often only being stopped by thick concrete or a large amount of water.   Servant of God who contributed significantly to our understanding of the biological effects of radiation     Exercises:    List the four ways that we can help lessen our exposure to radiation when working with radioactive materials.    Use as little as needed, minimize the time of exposure, use appropriate shielding, and work at the maximum distance possible.      What type of radiation is the easiest to block with shielding? Which types are the hardest to block?    Easiest: alpha. Hardest: neutrons and gamma rays.      How do the mass and charge of radiation relate to how easy it is to block that type of radiation?    The more mass and charge the radiation has, the easier it is to block. Radiation with low mass and no charge is difficult to block.      A person would be exposed to 4.0 mGy of radiation at 10.0 m from a radiation source. How much radiation would they be exposed to at:     20.0 m    1.0 mGy      100. m    0.040 mGy      2.5 m    64 mGy       Rearrange to solve for .           A worker needs to keep radiation exposure below 5.0 mGy. If the worker would be exposed to 15 mGy at a distance of 2.5 m, what is the closest distance the worker can be to the radiation source without exceeding the maximum dose?    4.3 m     "
 },
 {
   "id": "sec-nuclear6-2",
@@ -4474,76 +4393,85 @@ var ptx_lunr_docs = [
   "body": "Summary: "
 },
 {
-  "id": "sec-nuclear6-4",
+  "id": "sec-nuclear6-10",
   "level": "2",
-  "url": "sec-nuclear6.html#sec-nuclear6-4",
-  "type": "Paragraph (with a defined term)",
-  "number": "",
-  "title": "",
-  "body": "half lives "
+  "url": "sec-nuclear6.html#sec-nuclear6-10",
+  "type": "Table",
+  "number": "5.6.1",
+  "title": "Radiation shielding needs",
+  "body": " Radiation shielding needs    Alpha particles  Beta particles  Gamma rays  Neutrons    Paper or skin  Aluminum or plexiglass  Lead  Thick concrete or water    "
 },
 {
-  "id": "sec-nuclear6-10-2-2",
+  "id": "sec-nuclear6-13-2",
   "level": "2",
-  "url": "sec-nuclear6.html#sec-nuclear6-10-2-2",
+  "url": "sec-nuclear6.html#sec-nuclear6-13-2",
   "type": "Exercise",
   "number": "5.6.1",
   "title": "",
-  "body": "  1 half-life?        "
+  "body": "  List the four ways that we can help lessen our exposure to radiation when working with radioactive materials.    Use as little as needed, minimize the time of exposure, use appropriate shielding, and work at the maximum distance possible.   "
 },
 {
-  "id": "sec-nuclear6-10-2-3",
+  "id": "sec-nuclear6-13-3",
   "level": "2",
-  "url": "sec-nuclear6.html#sec-nuclear6-10-2-3",
+  "url": "sec-nuclear6.html#sec-nuclear6-13-3",
   "type": "Exercise",
   "number": "5.6.2",
   "title": "",
-  "body": "  2 half-lives?        "
+  "body": "  What type of radiation is the easiest to block with shielding? Which types are the hardest to block?    Easiest: alpha. Hardest: neutrons and gamma rays.   "
 },
 {
-  "id": "sec-nuclear6-10-2-4",
+  "id": "sec-nuclear6-13-4",
   "level": "2",
-  "url": "sec-nuclear6.html#sec-nuclear6-10-2-4",
+  "url": "sec-nuclear6.html#sec-nuclear6-13-4",
   "type": "Exercise",
   "number": "5.6.3",
   "title": "",
-  "body": "  7 half-lives?        "
+  "body": "  How do the mass and charge of radiation relate to how easy it is to block that type of radiation?    The more mass and charge the radiation has, the easier it is to block. Radiation with low mass and no charge is difficult to block.   "
 },
 {
-  "id": "sec-nuclear6-10-3",
+  "id": "sec-nuclear6-13-5-2",
   "level": "2",
-  "url": "sec-nuclear6.html#sec-nuclear6-10-3",
+  "url": "sec-nuclear6.html#sec-nuclear6-13-5-2",
   "type": "Exercise",
   "number": "5.6.4",
   "title": "",
-  "body": "  After 4 half-lives, what percentage of the original radioactive material will remain? Round to 3 significant figures.        "
+  "body": "  20.0 m    1.0 mGy   "
 },
 {
-  "id": "sec-nuclear6-10-4",
+  "id": "sec-nuclear6-13-5-3",
   "level": "2",
-  "url": "sec-nuclear6.html#sec-nuclear6-10-4",
+  "url": "sec-nuclear6.html#sec-nuclear6-13-5-3",
   "type": "Exercise",
   "number": "5.6.5",
   "title": "",
-  "body": "  If 28.5 mg of radioactive material with a half-life of 17 days is allowed to decay for 8 days, how much will remain? Round to 3 significant figures.    20.6 mg   "
+  "body": "  100. m    0.040 mGy   "
 },
 {
-  "id": "sec-nuclear6-10-5",
+  "id": "sec-nuclear6-13-5-4",
   "level": "2",
-  "url": "sec-nuclear6.html#sec-nuclear6-10-5",
+  "url": "sec-nuclear6.html#sec-nuclear6-13-5-4",
   "type": "Exercise",
   "number": "5.6.6",
   "title": "",
-  "body": "   Bq of radioactive material is purchased. It has a half-life of 23 hours. After exactly 7 days, how much radioactive material will remain? Round to 2 significant figures.     Bq   "
+  "body": "  2.5 m    64 mGy   "
 },
 {
-  "id": "sec-nuclear6-10-6",
+  "id": "sec-nuclear6-13-6",
   "level": "2",
-  "url": "sec-nuclear6.html#sec-nuclear6-10-6",
+  "url": "sec-nuclear6.html#sec-nuclear6-13-6",
   "type": "Exercise",
   "number": "5.6.7",
   "title": "",
-  "body": "  A lab orders 16 mCi of radioactive material. After 8 days, 2.0 mCi remains. What is the half-life of the material? Round to the nearest tenth of a day.    2.7 days   "
+  "body": "  Rearrange to solve for .        "
+},
+{
+  "id": "sec-nuclear6-13-7",
+  "level": "2",
+  "url": "sec-nuclear6.html#sec-nuclear6-13-7",
+  "type": "Exercise",
+  "number": "5.6.8",
+  "title": "",
+  "body": "  A worker needs to keep radiation exposure below 5.0 mGy. If the worker would be exposed to 15 mGy at a distance of 2.5 m, what is the closest distance the worker can be to the radiation source without exceeding the maximum dose?    4.3 m   "
 },
 {
   "id": "sec-nuclear7",
@@ -4551,537 +4479,627 @@ var ptx_lunr_docs = [
   "url": "sec-nuclear7.html",
   "type": "Section",
   "number": "5.7",
+  "title": "Half-life of Radioisotopes",
+  "body": " Half-life of Radioisotopes   Summary:      Meaning of a half-life    Every half life, the amount of radioactive material decreases by a factor of     Amount of radioactivity remaining after a certain time can be calculated using the half-life formula       Radioactive isotopes decay in a random fashion. As they decay, atoms in the sample change and the sample gradually loses its radioactive properties because less of the original radioactive isotope remains. We measure the decay rate of radioactive isotopes using half lives . One half-life is the amount of time required for the decay rate of a substance to decrease by a factor of one-half.  After one half-life, one-half of the original isotope remains. After a second half-life, one-half of one-half remains, or one-fourth. After each subsequent half-life, the amount of original radioactive isotope decreases by one-half again. The amount of radioactive isotope or its decay rate after a given time can be calculated with:     In this formula, is the decay rate or amount of isotope at time , is the original rate or amount, is the elapsed time, and is the half-life of the isotope.  For example, if we begin with 17 mCi of radioactive material with a half-life of 8 days and 30 days pass, the calculation is mCi. Half-lives can range from seconds or minutes to thousands of years. Isotopes used clinically generally have short half-lives, on the order of days or weeks, because they decay quickly and can produce a useful radiation dose with less material.   The problem of nuclear waste  Nuclear power plants in the United States produce a large amount of nuclear waste. This nuclear waste has half-life values of thousands of years. This creates a massive safety and storage problem. But what if that didn't have to be the case? Could we use nuclear power and do a better job taking care of creation?     Exercises:    What fraction of the original radioactivity remains in a sample after...     1 half-life?           2 half-lives?           7 half-lives?            After 4 half-lives, what percentage of the original radioactive material will remain? Round to 3 significant figures.           If 28.5 mg of radioactive material with a half-life of 17 days is allowed to decay for 8 days, how much will remain? Round to 3 significant figures.    20.6 mg       Bq of radioactive material is purchased. It has a half-life of 23 hours. After exactly 7 days, how much radioactive material will remain? Round to 2 significant figures.     Bq      A lab orders 16 mCi of radioactive material. After 8 days, 2.0 mCi remains. What is the half-life of the material? Round to the nearest tenth of a day.    2.7 days     "
+},
+{
+  "id": "sec-nuclear7-2",
+  "level": "2",
+  "url": "sec-nuclear7.html#sec-nuclear7-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Summary: "
+},
+{
+  "id": "sec-nuclear7-4",
+  "level": "2",
+  "url": "sec-nuclear7.html#sec-nuclear7-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "half lives "
+},
+{
+  "id": "sec-nuclear7-10-2-2",
+  "level": "2",
+  "url": "sec-nuclear7.html#sec-nuclear7-10-2-2",
+  "type": "Exercise",
+  "number": "5.7.1",
+  "title": "",
+  "body": "  1 half-life?        "
+},
+{
+  "id": "sec-nuclear7-10-2-3",
+  "level": "2",
+  "url": "sec-nuclear7.html#sec-nuclear7-10-2-3",
+  "type": "Exercise",
+  "number": "5.7.2",
+  "title": "",
+  "body": "  2 half-lives?        "
+},
+{
+  "id": "sec-nuclear7-10-2-4",
+  "level": "2",
+  "url": "sec-nuclear7.html#sec-nuclear7-10-2-4",
+  "type": "Exercise",
+  "number": "5.7.3",
+  "title": "",
+  "body": "  7 half-lives?        "
+},
+{
+  "id": "sec-nuclear7-10-3",
+  "level": "2",
+  "url": "sec-nuclear7.html#sec-nuclear7-10-3",
+  "type": "Exercise",
+  "number": "5.7.4",
+  "title": "",
+  "body": "  After 4 half-lives, what percentage of the original radioactive material will remain? Round to 3 significant figures.        "
+},
+{
+  "id": "sec-nuclear7-10-4",
+  "level": "2",
+  "url": "sec-nuclear7.html#sec-nuclear7-10-4",
+  "type": "Exercise",
+  "number": "5.7.5",
+  "title": "",
+  "body": "  If 28.5 mg of radioactive material with a half-life of 17 days is allowed to decay for 8 days, how much will remain? Round to 3 significant figures.    20.6 mg   "
+},
+{
+  "id": "sec-nuclear7-10-5",
+  "level": "2",
+  "url": "sec-nuclear7.html#sec-nuclear7-10-5",
+  "type": "Exercise",
+  "number": "5.7.6",
+  "title": "",
+  "body": "   Bq of radioactive material is purchased. It has a half-life of 23 hours. After exactly 7 days, how much radioactive material will remain? Round to 2 significant figures.     Bq   "
+},
+{
+  "id": "sec-nuclear7-10-6",
+  "level": "2",
+  "url": "sec-nuclear7.html#sec-nuclear7-10-6",
+  "type": "Exercise",
+  "number": "5.7.7",
+  "title": "",
+  "body": "  A lab orders 16 mCi of radioactive material. After 8 days, 2.0 mCi remains. What is the half-life of the material? Round to the nearest tenth of a day.    2.7 days   "
+},
+{
+  "id": "sec-nuclear8",
+  "level": "1",
+  "url": "sec-nuclear8.html",
+  "type": "Section",
+  "number": "5.8",
   "title": "Additional exercises for Chapter 5",
   "body": " Additional exercises for Chapter 5   These questions were generated by ChatGPT using prompts from Dr. Vranish. The questions have been edited and the answers to the questions have been confirmed by Dr. Vranish    5.1: Types of Radioactivity   Particle notation   Give the nuclear symbol, mass number, and charge of an alpha particle.     ; mass number 4, charge .     Beta identity   What particle is emitted in beta decay?    An electron, conventionally written .     Gamma properties   Does a gamma photon carry electric charge or mass?    Neither; its charge and mass number are zero.     Positron   How does a positron differ from an electron in charge and mass?    It has the same mass but opposite (positive) charge.     Charge ranking   Order beta, gamma, and alpha radiation by electric charge.    Beta: ; gamma: 0; alpha: .     Mass comparison   Which has greater particle mass, an alpha particle or a beta particle?    The alpha particle.     Lacks a charge   Which of alpha, beta, positrons, protons, neutrons and gamma radiation lacks an electrical charge?    Gamma radiation, and neutrons     Atomic effect   Which listed emission leaves both atomic number and mass number unchanged?    Gamma emission.     Misconception   Does beta emission mean an orbital electron simply escaped from an otherwise unchanged nucleus?    No. A nuclear neutron converts to a proton, with an electron being emitted.     Identification   A nuclear emission has mass number of 1 and charge . Identify it.    A proton      5.2: Balancing Decay Reactions   Alpha equation   Complete .     .     Beta daughter reasoning   Phosphorus-32 emits a beta particle. Predict the resulting isotope and explain why the atomic number rises although the mass number stays fixed.    The daughter is . A neutron converts to a proton which affects the atomic number. The mass of a proton an neutron are essentially the same, so the mass number doesn't change.     Positron verification   A proposed positron decay is . Correct it.    The resulting isotope must be because ; mass number remains 18.     Gamma equation   Write the gamma emission of excited technetium-99, denoted .     .     Missing emission   Identify the emission in .    An alpha particle, .     Conservation check   Why is not a balanced beta-decay equation?    Atomic-number sums differ; the product isotope should have atomic number 7.     Sequential decay   A nucleus undergoes alpha decay then beta decay. What are the net changes in mass and atomic number?    Mass number decreases by 4; atomic number decreases by 1.     Electron capture   Electron capture is a process that can occur in the nucleus of certain atoms. It follows the same rules as radioactive decay, but in the opposite direction. Complete in simplified notation.          Reverse inference    is produced from an alpha decay reaction. Find the parent isotope.     .     Element change   Why does gamma emission not turn one element into another?    It changes nuclear energy, not proton count.      5.3: Uses of Radioactive Materials   Chain reaction   Explain how neutrons sustain a fission chain reaction.    Neutrons released by one fission event can trigger fission in additional nuclei.     Control rods   What role do neutron-absorbing control rods play in a reactor?    They reduce available neutrons and control the chain reaction rate.     Tracer   Why can a small radioactive tracer help locate a substance within a body?    Its emitted radiation can be detected outside the body to reveal its distribution.     PET signal   What produces the photons detected in positron emission tomography?    A positron annihilates with an electron, typically producing two gamma photons.     Targeting   Why might a glucose-like tracer accumulate more strongly in some tumors?    Some tumors have elevated glucose uptake     Therapy versus imaging   How does using radiation to destroy tumor cells differ from using a tracer to image them?    Therapy aims to deliver damaging energy; imaging aims to detect distribution but with less damaging quantities of radiation     Isotope choice   Why is a very long-lived tracer often undesirable for short diagnostic imaging?    It can continue irradiating the person after useful imaging has ended.     Energy pathway   Trace the main energy conversions from fission to electricity in a typical power plant.    Nuclear energy becomes heat, then turbine mechanical energy, then electrical energy.     Sterilization   How can radiation sterilize equipment without heating it to a high temperature?    Ionizing radiation damages microorganisms and their molecular machinery.      5.4: Measuring radioactivity   Activity conversion   Convert 2.00 Ci to Bq using Bq.     Bq.     Reverse conversion   Convert Bq to mCi.    2.00 mCi.     Disintegration count   A source has constant activity 500. Bq over 10.0 s. How many decays are expected?     decays.     Activity meaning   What is the definition of one Bq?    One nuclear decay per second.     Conversions   If a patient's body aborbs 3.1mGy of proton radiation, how many Sv did they absorb? Is the person likely fine, soon to be sick, or soon to be dead?    0.031 Sv; They are close to increasing their cancer risk, but they are below the 0.5 Sv threshold for radiation sickness.     Absorbed dose   Convert 250. rad to Gy using 100 rad = 1 Gy.    2.50 Gy     Equivalent dose   Convert 75.0 mrem to mSv using 100 rem = 1 Sv.    0.750 mSv.     Quantity distinction   Explain the difference between activity and absorbed dose.    Activity measures decay rate; absorbed dose measures energy deposited per mass.     Biological weighting   Why might equal absorbed doses of different radiation types have different biological effects?    Radiation types have different biological effectiveness, represented by weighting factors.     Energy per mass   A person absorbs 15 rad of alpha particles. What is that equivalent to in Sv? Also, is the person likely fine, soon to be sick, or soon to be dead?    3Sv, they likely experience a fatal dose (a dose of 3-4 Sv is lethal to half of the people exposed to that amount).     Comparison   Which source has greater activity: 1.00 microcurie or Bq?    The latter; 1.00 microcurie is Bq.      5.5: Radiation Safety   Time   For a fixed dose rate, what happens to exposure when time is halved?    The dose is halved.     Distance   For an unshielded point source, what happens to intensity when distance doubles?    It falls to one quarter by the inverse-square relationship.     Shielding   Which is more easily stopped by paper, alpha or gamma radiation?    Alpha radiation.     Internal contamination   Why is preventing inhalation of radioactive dust important?    It prevents radioactive material from becoming an internal source of exposure.     Practical control   How can remote handling tools reduce exposure?    They increase distance from the source and may allow the presence of shielding between the operator and the material.     Inverse distance   A point-source dose rate is 8.0 mrad\/h at 1.0 m. What is it at 4.0 m under the same assumptions?    0.50 mrad\/h.     Dose calculation   At a hypothetical constant dose rate of 0.20 mSv\/h, what dose accumulates in 15 min?    0.050 mSv.     Combined controls   Time is halved and distance from an unshielded point source is doubled. What fraction of the original dose remains?    One eighth.     Protective clothing   Does wearing rubber gloves provide substantial shielding from penetrating gamma radiation?    No. Gloves mainly help prevent contamination; penetrating radiation requires appropriate shielding.      5.6: Half-life of Radioisotopes   Whole half-lives   An 80.0 mg sample undergoes three half-lives of decay. Find the amount remaining.    10.0 mg.     Elapsed time   A nuclide has half-life 6.00 h. How long is required for activity to fall to one quarter?    12.0 h.     Half-life inference   Activity drops from 160 Bq to 20 Bq in 9.0 days. Find the half-life.    3.0 days.     Fractional time   Find the fraction remaining after half a half-life.     , or 70.7 percent.     Reverse amount   A sample contains 5.00 mg after two half-lives. What was its starting amount?    20.0 mg.     Decayed fraction   What percentage of a radioactive sample remains after four half-lives?    93.75 percent.     Different nuclides   Two equally active sources have half-lives of 1 h and 10 h. Which has higher activity after 5 h?    The 10 h source.     Activity model   A source starts at 25000 Bq with half-life 2.00 days. Find activity after 7.00 days.    2200 Bq.     Misconception   Does every remaining nucleus necessarily decay during the next half-life?    No. Decay is probabilistic; half the population is expected to remain.     Threshold   How many whole half-lives are needed for less than 1 percent to remain?    Seven, leaving about 0.781 percent.     "
 },
 {
   "id": "new-36-01",
   "level": "2",
-  "url": "sec-nuclear7.html#new-36-01",
+  "url": "sec-nuclear8.html#new-36-01",
   "type": "Exercise",
-  "number": "5.7.1",
+  "number": "5.8.1",
   "title": "Particle notation.",
   "body": " Particle notation   Give the nuclear symbol, mass number, and charge of an alpha particle.     ; mass number 4, charge .   "
 },
 {
   "id": "new-36-02",
   "level": "2",
-  "url": "sec-nuclear7.html#new-36-02",
+  "url": "sec-nuclear8.html#new-36-02",
   "type": "Exercise",
-  "number": "5.7.2",
+  "number": "5.8.2",
   "title": "Beta identity.",
   "body": " Beta identity   What particle is emitted in beta decay?    An electron, conventionally written .   "
 },
 {
   "id": "new-36-03",
   "level": "2",
-  "url": "sec-nuclear7.html#new-36-03",
+  "url": "sec-nuclear8.html#new-36-03",
   "type": "Exercise",
-  "number": "5.7.3",
+  "number": "5.8.3",
   "title": "Gamma properties.",
   "body": " Gamma properties   Does a gamma photon carry electric charge or mass?    Neither; its charge and mass number are zero.   "
 },
 {
   "id": "new-36-04",
   "level": "2",
-  "url": "sec-nuclear7.html#new-36-04",
+  "url": "sec-nuclear8.html#new-36-04",
   "type": "Exercise",
-  "number": "5.7.4",
+  "number": "5.8.4",
   "title": "Positron.",
   "body": " Positron   How does a positron differ from an electron in charge and mass?    It has the same mass but opposite (positive) charge.   "
 },
 {
   "id": "new-36-05",
   "level": "2",
-  "url": "sec-nuclear7.html#new-36-05",
+  "url": "sec-nuclear8.html#new-36-05",
   "type": "Exercise",
-  "number": "5.7.5",
+  "number": "5.8.5",
   "title": "Charge ranking.",
   "body": " Charge ranking   Order beta, gamma, and alpha radiation by electric charge.    Beta: ; gamma: 0; alpha: .   "
 },
 {
   "id": "new-36-06",
   "level": "2",
-  "url": "sec-nuclear7.html#new-36-06",
+  "url": "sec-nuclear8.html#new-36-06",
   "type": "Exercise",
-  "number": "5.7.6",
+  "number": "5.8.6",
   "title": "Mass comparison.",
   "body": " Mass comparison   Which has greater particle mass, an alpha particle or a beta particle?    The alpha particle.   "
 },
 {
   "id": "new-36-07",
   "level": "2",
-  "url": "sec-nuclear7.html#new-36-07",
+  "url": "sec-nuclear8.html#new-36-07",
   "type": "Exercise",
-  "number": "5.7.7",
+  "number": "5.8.7",
   "title": "Lacks a charge.",
   "body": " Lacks a charge   Which of alpha, beta, positrons, protons, neutrons and gamma radiation lacks an electrical charge?    Gamma radiation, and neutrons   "
 },
 {
   "id": "new-36-08",
   "level": "2",
-  "url": "sec-nuclear7.html#new-36-08",
+  "url": "sec-nuclear8.html#new-36-08",
   "type": "Exercise",
-  "number": "5.7.8",
+  "number": "5.8.8",
   "title": "Atomic effect.",
   "body": " Atomic effect   Which listed emission leaves both atomic number and mass number unchanged?    Gamma emission.   "
 },
 {
   "id": "new-36-09",
   "level": "2",
-  "url": "sec-nuclear7.html#new-36-09",
+  "url": "sec-nuclear8.html#new-36-09",
   "type": "Exercise",
-  "number": "5.7.9",
+  "number": "5.8.9",
   "title": "Misconception.",
   "body": " Misconception   Does beta emission mean an orbital electron simply escaped from an otherwise unchanged nucleus?    No. A nuclear neutron converts to a proton, with an electron being emitted.   "
 },
 {
   "id": "new-36-10",
   "level": "2",
-  "url": "sec-nuclear7.html#new-36-10",
+  "url": "sec-nuclear8.html#new-36-10",
   "type": "Exercise",
-  "number": "5.7.10",
+  "number": "5.8.10",
   "title": "Identification.",
   "body": " Identification   A nuclear emission has mass number of 1 and charge . Identify it.    A proton   "
 },
 {
   "id": "new-37-01",
   "level": "2",
-  "url": "sec-nuclear7.html#new-37-01",
+  "url": "sec-nuclear8.html#new-37-01",
   "type": "Exercise",
-  "number": "5.7.1",
+  "number": "5.8.1",
   "title": "Alpha equation.",
   "body": " Alpha equation   Complete .     .   "
 },
 {
   "id": "new-37-02",
   "level": "2",
-  "url": "sec-nuclear7.html#new-37-02",
+  "url": "sec-nuclear8.html#new-37-02",
   "type": "Exercise",
-  "number": "5.7.2",
+  "number": "5.8.2",
   "title": "Beta daughter reasoning.",
   "body": " Beta daughter reasoning   Phosphorus-32 emits a beta particle. Predict the resulting isotope and explain why the atomic number rises although the mass number stays fixed.    The daughter is . A neutron converts to a proton which affects the atomic number. The mass of a proton an neutron are essentially the same, so the mass number doesn't change.   "
 },
 {
   "id": "new-37-03",
   "level": "2",
-  "url": "sec-nuclear7.html#new-37-03",
+  "url": "sec-nuclear8.html#new-37-03",
   "type": "Exercise",
-  "number": "5.7.3",
+  "number": "5.8.3",
   "title": "Positron verification.",
   "body": " Positron verification   A proposed positron decay is . Correct it.    The resulting isotope must be because ; mass number remains 18.   "
 },
 {
   "id": "new-37-04",
   "level": "2",
-  "url": "sec-nuclear7.html#new-37-04",
+  "url": "sec-nuclear8.html#new-37-04",
   "type": "Exercise",
-  "number": "5.7.4",
+  "number": "5.8.4",
   "title": "Gamma equation.",
   "body": " Gamma equation   Write the gamma emission of excited technetium-99, denoted .     .   "
 },
 {
   "id": "new-37-05",
   "level": "2",
-  "url": "sec-nuclear7.html#new-37-05",
+  "url": "sec-nuclear8.html#new-37-05",
   "type": "Exercise",
-  "number": "5.7.5",
+  "number": "5.8.5",
   "title": "Missing emission.",
   "body": " Missing emission   Identify the emission in .    An alpha particle, .   "
 },
 {
   "id": "new-37-06",
   "level": "2",
-  "url": "sec-nuclear7.html#new-37-06",
+  "url": "sec-nuclear8.html#new-37-06",
   "type": "Exercise",
-  "number": "5.7.6",
+  "number": "5.8.6",
   "title": "Conservation check.",
   "body": " Conservation check   Why is not a balanced beta-decay equation?    Atomic-number sums differ; the product isotope should have atomic number 7.   "
 },
 {
   "id": "new-37-07",
   "level": "2",
-  "url": "sec-nuclear7.html#new-37-07",
+  "url": "sec-nuclear8.html#new-37-07",
   "type": "Exercise",
-  "number": "5.7.7",
+  "number": "5.8.7",
   "title": "Sequential decay.",
   "body": " Sequential decay   A nucleus undergoes alpha decay then beta decay. What are the net changes in mass and atomic number?    Mass number decreases by 4; atomic number decreases by 1.   "
 },
 {
   "id": "new-37-08",
   "level": "2",
-  "url": "sec-nuclear7.html#new-37-08",
+  "url": "sec-nuclear8.html#new-37-08",
   "type": "Exercise",
-  "number": "5.7.8",
+  "number": "5.8.8",
   "title": "Electron capture.",
   "body": " Electron capture   Electron capture is a process that can occur in the nucleus of certain atoms. It follows the same rules as radioactive decay, but in the opposite direction. Complete in simplified notation.        "
 },
 {
   "id": "new-37-09",
   "level": "2",
-  "url": "sec-nuclear7.html#new-37-09",
+  "url": "sec-nuclear8.html#new-37-09",
   "type": "Exercise",
-  "number": "5.7.9",
+  "number": "5.8.9",
   "title": "Reverse inference.",
   "body": " Reverse inference    is produced from an alpha decay reaction. Find the parent isotope.     .   "
 },
 {
   "id": "new-37-10",
   "level": "2",
-  "url": "sec-nuclear7.html#new-37-10",
+  "url": "sec-nuclear8.html#new-37-10",
   "type": "Exercise",
-  "number": "5.7.10",
+  "number": "5.8.10",
   "title": "Element change.",
   "body": " Element change   Why does gamma emission not turn one element into another?    It changes nuclear energy, not proton count.   "
 },
 {
   "id": "new-38-01",
   "level": "2",
-  "url": "sec-nuclear7.html#new-38-01",
+  "url": "sec-nuclear8.html#new-38-01",
   "type": "Exercise",
-  "number": "5.7.1",
+  "number": "5.8.1",
   "title": "Chain reaction.",
   "body": " Chain reaction   Explain how neutrons sustain a fission chain reaction.    Neutrons released by one fission event can trigger fission in additional nuclei.   "
 },
 {
   "id": "new-38-02",
   "level": "2",
-  "url": "sec-nuclear7.html#new-38-02",
+  "url": "sec-nuclear8.html#new-38-02",
   "type": "Exercise",
-  "number": "5.7.2",
+  "number": "5.8.2",
   "title": "Control rods.",
   "body": " Control rods   What role do neutron-absorbing control rods play in a reactor?    They reduce available neutrons and control the chain reaction rate.   "
 },
 {
   "id": "new-38-03",
   "level": "2",
-  "url": "sec-nuclear7.html#new-38-03",
+  "url": "sec-nuclear8.html#new-38-03",
   "type": "Exercise",
-  "number": "5.7.3",
+  "number": "5.8.3",
   "title": "Tracer.",
   "body": " Tracer   Why can a small radioactive tracer help locate a substance within a body?    Its emitted radiation can be detected outside the body to reveal its distribution.   "
 },
 {
   "id": "new-38-04",
   "level": "2",
-  "url": "sec-nuclear7.html#new-38-04",
+  "url": "sec-nuclear8.html#new-38-04",
   "type": "Exercise",
-  "number": "5.7.4",
+  "number": "5.8.4",
   "title": "PET signal.",
   "body": " PET signal   What produces the photons detected in positron emission tomography?    A positron annihilates with an electron, typically producing two gamma photons.   "
 },
 {
   "id": "new-38-05",
   "level": "2",
-  "url": "sec-nuclear7.html#new-38-05",
+  "url": "sec-nuclear8.html#new-38-05",
   "type": "Exercise",
-  "number": "5.7.5",
+  "number": "5.8.5",
   "title": "Targeting.",
   "body": " Targeting   Why might a glucose-like tracer accumulate more strongly in some tumors?    Some tumors have elevated glucose uptake   "
 },
 {
   "id": "new-38-06",
   "level": "2",
-  "url": "sec-nuclear7.html#new-38-06",
+  "url": "sec-nuclear8.html#new-38-06",
   "type": "Exercise",
-  "number": "5.7.6",
+  "number": "5.8.6",
   "title": "Therapy versus imaging.",
   "body": " Therapy versus imaging   How does using radiation to destroy tumor cells differ from using a tracer to image them?    Therapy aims to deliver damaging energy; imaging aims to detect distribution but with less damaging quantities of radiation   "
 },
 {
   "id": "new-38-07",
   "level": "2",
-  "url": "sec-nuclear7.html#new-38-07",
+  "url": "sec-nuclear8.html#new-38-07",
   "type": "Exercise",
-  "number": "5.7.7",
+  "number": "5.8.7",
   "title": "Isotope choice.",
   "body": " Isotope choice   Why is a very long-lived tracer often undesirable for short diagnostic imaging?    It can continue irradiating the person after useful imaging has ended.   "
 },
 {
   "id": "new-38-08",
   "level": "2",
-  "url": "sec-nuclear7.html#new-38-08",
+  "url": "sec-nuclear8.html#new-38-08",
   "type": "Exercise",
-  "number": "5.7.8",
+  "number": "5.8.8",
   "title": "Energy pathway.",
   "body": " Energy pathway   Trace the main energy conversions from fission to electricity in a typical power plant.    Nuclear energy becomes heat, then turbine mechanical energy, then electrical energy.   "
 },
 {
   "id": "new-38-10",
   "level": "2",
-  "url": "sec-nuclear7.html#new-38-10",
+  "url": "sec-nuclear8.html#new-38-10",
   "type": "Exercise",
-  "number": "5.7.9",
+  "number": "5.8.9",
   "title": "Sterilization.",
   "body": " Sterilization   How can radiation sterilize equipment without heating it to a high temperature?    Ionizing radiation damages microorganisms and their molecular machinery.   "
 },
 {
   "id": "new-39-01",
   "level": "2",
-  "url": "sec-nuclear7.html#new-39-01",
+  "url": "sec-nuclear8.html#new-39-01",
   "type": "Exercise",
-  "number": "5.7.1",
+  "number": "5.8.1",
   "title": "Activity conversion.",
   "body": " Activity conversion   Convert 2.00 Ci to Bq using Bq.     Bq.   "
 },
 {
   "id": "new-39-02",
   "level": "2",
-  "url": "sec-nuclear7.html#new-39-02",
+  "url": "sec-nuclear8.html#new-39-02",
   "type": "Exercise",
-  "number": "5.7.2",
+  "number": "5.8.2",
   "title": "Reverse conversion.",
   "body": " Reverse conversion   Convert Bq to mCi.    2.00 mCi.   "
 },
 {
   "id": "new-39-03",
   "level": "2",
-  "url": "sec-nuclear7.html#new-39-03",
+  "url": "sec-nuclear8.html#new-39-03",
   "type": "Exercise",
-  "number": "5.7.3",
+  "number": "5.8.3",
   "title": "Disintegration count.",
   "body": " Disintegration count   A source has constant activity 500. Bq over 10.0 s. How many decays are expected?     decays.   "
 },
 {
   "id": "new-39-04",
   "level": "2",
-  "url": "sec-nuclear7.html#new-39-04",
+  "url": "sec-nuclear8.html#new-39-04",
   "type": "Exercise",
-  "number": "5.7.4",
+  "number": "5.8.4",
   "title": "Activity meaning.",
   "body": " Activity meaning   What is the definition of one Bq?    One nuclear decay per second.   "
 },
 {
   "id": "new-39-044",
   "level": "2",
-  "url": "sec-nuclear7.html#new-39-044",
+  "url": "sec-nuclear8.html#new-39-044",
   "type": "Exercise",
-  "number": "5.7.5",
+  "number": "5.8.5",
   "title": "Conversions.",
   "body": " Conversions   If a patient's body aborbs 3.1mGy of proton radiation, how many Sv did they absorb? Is the person likely fine, soon to be sick, or soon to be dead?    0.031 Sv; They are close to increasing their cancer risk, but they are below the 0.5 Sv threshold for radiation sickness.   "
 },
 {
   "id": "new-39-05",
   "level": "2",
-  "url": "sec-nuclear7.html#new-39-05",
+  "url": "sec-nuclear8.html#new-39-05",
   "type": "Exercise",
-  "number": "5.7.6",
+  "number": "5.8.6",
   "title": "Absorbed dose.",
   "body": " Absorbed dose   Convert 250. rad to Gy using 100 rad = 1 Gy.    2.50 Gy   "
 },
 {
   "id": "new-39-06",
   "level": "2",
-  "url": "sec-nuclear7.html#new-39-06",
+  "url": "sec-nuclear8.html#new-39-06",
   "type": "Exercise",
-  "number": "5.7.7",
+  "number": "5.8.7",
   "title": "Equivalent dose.",
   "body": " Equivalent dose   Convert 75.0 mrem to mSv using 100 rem = 1 Sv.    0.750 mSv.   "
 },
 {
   "id": "new-39-07",
   "level": "2",
-  "url": "sec-nuclear7.html#new-39-07",
+  "url": "sec-nuclear8.html#new-39-07",
   "type": "Exercise",
-  "number": "5.7.8",
+  "number": "5.8.8",
   "title": "Quantity distinction.",
   "body": " Quantity distinction   Explain the difference between activity and absorbed dose.    Activity measures decay rate; absorbed dose measures energy deposited per mass.   "
 },
 {
   "id": "new-39-08",
   "level": "2",
-  "url": "sec-nuclear7.html#new-39-08",
+  "url": "sec-nuclear8.html#new-39-08",
   "type": "Exercise",
-  "number": "5.7.9",
+  "number": "5.8.9",
   "title": "Biological weighting.",
   "body": " Biological weighting   Why might equal absorbed doses of different radiation types have different biological effects?    Radiation types have different biological effectiveness, represented by weighting factors.   "
 },
 {
   "id": "new-39-09",
   "level": "2",
-  "url": "sec-nuclear7.html#new-39-09",
+  "url": "sec-nuclear8.html#new-39-09",
   "type": "Exercise",
-  "number": "5.7.10",
+  "number": "5.8.10",
   "title": "Energy per mass.",
   "body": " Energy per mass   A person absorbs 15 rad of alpha particles. What is that equivalent to in Sv? Also, is the person likely fine, soon to be sick, or soon to be dead?    3Sv, they likely experience a fatal dose (a dose of 3-4 Sv is lethal to half of the people exposed to that amount).   "
 },
 {
   "id": "new-39-10",
   "level": "2",
-  "url": "sec-nuclear7.html#new-39-10",
+  "url": "sec-nuclear8.html#new-39-10",
   "type": "Exercise",
-  "number": "5.7.11",
+  "number": "5.8.11",
   "title": "Comparison.",
   "body": " Comparison   Which source has greater activity: 1.00 microcurie or Bq?    The latter; 1.00 microcurie is Bq.   "
 },
 {
   "id": "new-40-01",
   "level": "2",
-  "url": "sec-nuclear7.html#new-40-01",
+  "url": "sec-nuclear8.html#new-40-01",
   "type": "Exercise",
-  "number": "5.7.1",
+  "number": "5.8.1",
   "title": "Time.",
   "body": " Time   For a fixed dose rate, what happens to exposure when time is halved?    The dose is halved.   "
 },
 {
   "id": "new-40-02",
   "level": "2",
-  "url": "sec-nuclear7.html#new-40-02",
+  "url": "sec-nuclear8.html#new-40-02",
   "type": "Exercise",
-  "number": "5.7.2",
+  "number": "5.8.2",
   "title": "Distance.",
   "body": " Distance   For an unshielded point source, what happens to intensity when distance doubles?    It falls to one quarter by the inverse-square relationship.   "
 },
 {
   "id": "new-40-03",
   "level": "2",
-  "url": "sec-nuclear7.html#new-40-03",
+  "url": "sec-nuclear8.html#new-40-03",
   "type": "Exercise",
-  "number": "5.7.3",
+  "number": "5.8.3",
   "title": "Shielding.",
   "body": " Shielding   Which is more easily stopped by paper, alpha or gamma radiation?    Alpha radiation.   "
 },
 {
   "id": "new-40-04",
   "level": "2",
-  "url": "sec-nuclear7.html#new-40-04",
+  "url": "sec-nuclear8.html#new-40-04",
   "type": "Exercise",
-  "number": "5.7.4",
+  "number": "5.8.4",
   "title": "Internal contamination.",
   "body": " Internal contamination   Why is preventing inhalation of radioactive dust important?    It prevents radioactive material from becoming an internal source of exposure.   "
 },
 {
   "id": "new-40-05",
   "level": "2",
-  "url": "sec-nuclear7.html#new-40-05",
+  "url": "sec-nuclear8.html#new-40-05",
   "type": "Exercise",
-  "number": "5.7.5",
+  "number": "5.8.5",
   "title": "Practical control.",
   "body": " Practical control   How can remote handling tools reduce exposure?    They increase distance from the source and may allow the presence of shielding between the operator and the material.   "
 },
 {
   "id": "new-40-06",
   "level": "2",
-  "url": "sec-nuclear7.html#new-40-06",
+  "url": "sec-nuclear8.html#new-40-06",
   "type": "Exercise",
-  "number": "5.7.6",
+  "number": "5.8.6",
   "title": "Inverse distance.",
   "body": " Inverse distance   A point-source dose rate is 8.0 mrad\/h at 1.0 m. What is it at 4.0 m under the same assumptions?    0.50 mrad\/h.   "
 },
 {
   "id": "new-40-07",
   "level": "2",
-  "url": "sec-nuclear7.html#new-40-07",
+  "url": "sec-nuclear8.html#new-40-07",
   "type": "Exercise",
-  "number": "5.7.7",
+  "number": "5.8.7",
   "title": "Dose calculation.",
   "body": " Dose calculation   At a hypothetical constant dose rate of 0.20 mSv\/h, what dose accumulates in 15 min?    0.050 mSv.   "
 },
 {
   "id": "new-40-08",
   "level": "2",
-  "url": "sec-nuclear7.html#new-40-08",
+  "url": "sec-nuclear8.html#new-40-08",
   "type": "Exercise",
-  "number": "5.7.8",
+  "number": "5.8.8",
   "title": "Combined controls.",
   "body": " Combined controls   Time is halved and distance from an unshielded point source is doubled. What fraction of the original dose remains?    One eighth.   "
 },
 {
   "id": "new-40-09",
   "level": "2",
-  "url": "sec-nuclear7.html#new-40-09",
+  "url": "sec-nuclear8.html#new-40-09",
   "type": "Exercise",
-  "number": "5.7.9",
+  "number": "5.8.9",
   "title": "Protective clothing.",
   "body": " Protective clothing   Does wearing rubber gloves provide substantial shielding from penetrating gamma radiation?    No. Gloves mainly help prevent contamination; penetrating radiation requires appropriate shielding.   "
 },
 {
   "id": "new-41-01",
   "level": "2",
-  "url": "sec-nuclear7.html#new-41-01",
+  "url": "sec-nuclear8.html#new-41-01",
   "type": "Exercise",
-  "number": "5.7.1",
+  "number": "5.8.1",
   "title": "Whole half-lives.",
   "body": " Whole half-lives   An 80.0 mg sample undergoes three half-lives of decay. Find the amount remaining.    10.0 mg.   "
 },
 {
   "id": "new-41-02",
   "level": "2",
-  "url": "sec-nuclear7.html#new-41-02",
+  "url": "sec-nuclear8.html#new-41-02",
   "type": "Exercise",
-  "number": "5.7.2",
+  "number": "5.8.2",
   "title": "Elapsed time.",
   "body": " Elapsed time   A nuclide has half-life 6.00 h. How long is required for activity to fall to one quarter?    12.0 h.   "
 },
 {
   "id": "new-41-03",
   "level": "2",
-  "url": "sec-nuclear7.html#new-41-03",
+  "url": "sec-nuclear8.html#new-41-03",
   "type": "Exercise",
-  "number": "5.7.3",
+  "number": "5.8.3",
   "title": "Half-life inference.",
   "body": " Half-life inference   Activity drops from 160 Bq to 20 Bq in 9.0 days. Find the half-life.    3.0 days.   "
 },
 {
   "id": "new-41-04",
   "level": "2",
-  "url": "sec-nuclear7.html#new-41-04",
+  "url": "sec-nuclear8.html#new-41-04",
   "type": "Exercise",
-  "number": "5.7.4",
+  "number": "5.8.4",
   "title": "Fractional time.",
   "body": " Fractional time   Find the fraction remaining after half a half-life.     , or 70.7 percent.   "
 },
 {
   "id": "new-41-05",
   "level": "2",
-  "url": "sec-nuclear7.html#new-41-05",
+  "url": "sec-nuclear8.html#new-41-05",
   "type": "Exercise",
-  "number": "5.7.5",
+  "number": "5.8.5",
   "title": "Reverse amount.",
   "body": " Reverse amount   A sample contains 5.00 mg after two half-lives. What was its starting amount?    20.0 mg.   "
 },
 {
   "id": "new-41-06",
   "level": "2",
-  "url": "sec-nuclear7.html#new-41-06",
+  "url": "sec-nuclear8.html#new-41-06",
   "type": "Exercise",
-  "number": "5.7.6",
+  "number": "5.8.6",
   "title": "Decayed fraction.",
   "body": " Decayed fraction   What percentage of a radioactive sample remains after four half-lives?    93.75 percent.   "
 },
 {
   "id": "new-41-07",
   "level": "2",
-  "url": "sec-nuclear7.html#new-41-07",
+  "url": "sec-nuclear8.html#new-41-07",
   "type": "Exercise",
-  "number": "5.7.7",
+  "number": "5.8.7",
   "title": "Different nuclides.",
   "body": " Different nuclides   Two equally active sources have half-lives of 1 h and 10 h. Which has higher activity after 5 h?    The 10 h source.   "
 },
 {
   "id": "new-41-08",
   "level": "2",
-  "url": "sec-nuclear7.html#new-41-08",
+  "url": "sec-nuclear8.html#new-41-08",
   "type": "Exercise",
-  "number": "5.7.8",
+  "number": "5.8.8",
   "title": "Activity model.",
   "body": " Activity model   A source starts at 25000 Bq with half-life 2.00 days. Find activity after 7.00 days.    2200 Bq.   "
 },
 {
   "id": "new-41-09",
   "level": "2",
-  "url": "sec-nuclear7.html#new-41-09",
+  "url": "sec-nuclear8.html#new-41-09",
   "type": "Exercise",
-  "number": "5.7.9",
+  "number": "5.8.9",
   "title": "Misconception.",
   "body": " Misconception   Does every remaining nucleus necessarily decay during the next half-life?    No. Decay is probabilistic; half the population is expected to remain.   "
 },
 {
   "id": "new-41-10",
   "level": "2",
-  "url": "sec-nuclear7.html#new-41-10",
+  "url": "sec-nuclear8.html#new-41-10",
   "type": "Exercise",
-  "number": "5.7.10",
+  "number": "5.8.10",
   "title": "Threshold.",
   "body": " Threshold   How many whole half-lives are needed for less than 1 percent to remain?    Seven, leaving about 0.781 percent.   "
 },
