@@ -654,8 +654,8 @@ var ptx_lunr_docs = [
   "url": "sec-chem-faith5.html",
   "type": "Section",
   "number": "1.6",
-  "title": "Chemistry",
-  "body": " Chemistry   Summary:     What is the definition of chemistry, matter, and mass?    What is matter and what is energy?     Section 3: Chemistry   Modern science is separated into the disciplines of physics, chemistry, and biology. There is considerable overlap between these subjects since each discipline can influence the others. Chemistry is the study of the properties of matter . Matter can be defined as anything that occupies space and has mass . Basically, everything that you can see and touch is matter. Even particles that are too small to be seen, such as atoms and molecules, are still matter because they occupy space and have mass. Energy (defined in a later chapter), on the other hand, is NOT matter. It is a property that matter can have, but it is not a thing that occupies space. Light and heat are things that we can experience in the physical world, but they lack mass and thus are not matter. Sound is another example of energy. Sound is caused by the vibration of matter, but it refers to the vibration, not to the particles that are vibrating.  Chemistry is often referred to as the central science. This is because to fully understand the behavior and properties of matter, we first have to understand the laws of physics. Physics provides chemistry with information about the composition of matter and its most basic parts. It also provides chemists with an understanding of energy and how it interacts with matter. At the same time, all organisms are comprised of matter; thus, if we want to understand life, we need to understand the matter that comprises it. Chemistry aids biology by helping us understand how organisms function and can also help us learn how to manipulate biology, for instance by designing pharmaceuticals or pesticides.     Write down the definitions of chemistry, matter, and mass.      See the definitions in the text       For questions 2-5, answer the following question: Are the following things best described as matter or energy?      The heat from a fire      Energy        The smoke from a fire      Matter        The vibration of a string on a violin      Energy        A string on a violin      Matter        What are your career goals (discuss this with your group)? How might the knowledge of chemistry help you in your career?      Answers may vary        Even if you never directly use the knowledge from this course in your profession, does this course still have value to you? Is knowledge without purpose worthless?      Answers may vary for the question about the personal value of this course. Knowledge about creation contains knowledge of God. Knowing God is obviously good, so pursuing any knowledge of creation has inherent goodness.       "
+  "title": "\"Conflicts\" between science and faith",
+  "body": " \"Conflicts\" between science and faith   Summary:     Are miracles compatible with science?    Which matters the most, science or faith?        "
 },
 {
   "id": "sec-chem-faith5-2",
@@ -667,92 +667,110 @@ var ptx_lunr_docs = [
   "body": "Summary: "
 },
 {
-  "id": "sec-chem-faith5-4",
+  "id": "sec-chem-faith6",
+  "level": "1",
+  "url": "sec-chem-faith6.html",
+  "type": "Section",
+  "number": "1.7",
+  "title": "Chemistry",
+  "body": " Chemistry   Summary:     What is the definition of chemistry, matter, and mass?    What is matter and what is energy?     Section 3: Chemistry   Modern science is separated into the disciplines of physics, chemistry, and biology. There is considerable overlap between these subjects since each discipline can influence the others. Chemistry is the study of the properties of matter . Matter can be defined as anything that occupies space and has mass . Basically, everything that you can see and touch is matter. Even particles that are too small to be seen, such as atoms and molecules, are still matter because they occupy space and have mass. Energy (defined in a later chapter), on the other hand, is NOT matter. It is a property that matter can have, but it is not a thing that occupies space. Light and heat are things that we can experience in the physical world, but they lack mass and thus are not matter. Sound is another example of energy. Sound is caused by the vibration of matter, but it refers to the vibration, not to the particles that are vibrating.  Chemistry is often referred to as the central science. This is because to fully understand the behavior and properties of matter, we first have to understand the laws of physics. Physics provides chemistry with information about the composition of matter and its most basic parts. It also provides chemists with an understanding of energy and how it interacts with matter. At the same time, all organisms are comprised of matter; thus, if we want to understand life, we need to understand the matter that comprises it. Chemistry aids biology by helping us understand how organisms function and can also help us learn how to manipulate biology, for instance by designing pharmaceuticals or pesticides.     Write down the definitions of chemistry, matter, and mass.      See the definitions in the text       For questions 2-5, answer the following question: Are the following things best described as matter or energy?      The heat from a fire      Energy        The smoke from a fire      Matter        The vibration of a string on a violin      Energy        A string on a violin      Matter        What are your career goals (discuss this with your group)? How might the knowledge of chemistry help you in your career?      Answers may vary        Even if you never directly use the knowledge from this course in your profession, does this course still have value to you? Is knowledge without purpose worthless?      Answers may vary for the question about the personal value of this course. Knowledge about creation contains knowledge of God. Knowing God is obviously good, so pursuing any knowledge of creation has inherent goodness.       "
+},
+{
+  "id": "sec-chem-faith6-2",
   "level": "2",
-  "url": "sec-chem-faith5.html#sec-chem-faith5-4",
+  "url": "sec-chem-faith6.html#sec-chem-faith6-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Summary: "
+},
+{
+  "id": "sec-chem-faith6-4",
+  "level": "2",
+  "url": "sec-chem-faith6.html#sec-chem-faith6-4",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
   "body": "Section 3: Chemistry "
 },
 {
-  "id": "sec-chem-faith5-5",
+  "id": "sec-chem-faith6-5",
   "level": "2",
-  "url": "sec-chem-faith5.html#sec-chem-faith5-5",
+  "url": "sec-chem-faith6.html#sec-chem-faith6-5",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
   "body": "Chemistry matter mass "
 },
 {
-  "id": "exercises-chem-faith5-1",
+  "id": "exercises-chem-faith6-1",
   "level": "2",
-  "url": "sec-chem-faith5.html#exercises-chem-faith5-1",
+  "url": "sec-chem-faith6.html#exercises-chem-faith6-1",
   "type": "Exercise",
-  "number": "1.6.1",
+  "number": "1.7.1",
   "title": "",
   "body": "  Write down the definitions of chemistry, matter, and mass.      See the definitions in the text     "
 },
 {
-  "id": "exercises-chem-faith5-2",
+  "id": "exercises-chem-faith6-2",
   "level": "2",
-  "url": "sec-chem-faith5.html#exercises-chem-faith5-2",
+  "url": "sec-chem-faith6.html#exercises-chem-faith6-2",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
   "body": "For questions 2-5, answer the following question: Are the following things best described as matter or energy?  "
 },
 {
-  "id": "exercises-chem-faith5-3",
+  "id": "exercises-chem-faith6-3",
   "level": "2",
-  "url": "sec-chem-faith5.html#exercises-chem-faith5-3",
+  "url": "sec-chem-faith6.html#exercises-chem-faith6-3",
   "type": "Exercise",
-  "number": "1.6.2",
+  "number": "1.7.2",
   "title": "",
   "body": "  The heat from a fire      Energy     "
 },
 {
-  "id": "exercises-chem-faith5-4",
+  "id": "exercises-chem-faith6-4",
   "level": "2",
-  "url": "sec-chem-faith5.html#exercises-chem-faith5-4",
+  "url": "sec-chem-faith6.html#exercises-chem-faith6-4",
   "type": "Exercise",
-  "number": "1.6.3",
+  "number": "1.7.3",
   "title": "",
   "body": "  The smoke from a fire      Matter     "
 },
 {
-  "id": "exercises-chem-faith5-5",
+  "id": "exercises-chem-faith6-5",
   "level": "2",
-  "url": "sec-chem-faith5.html#exercises-chem-faith5-5",
+  "url": "sec-chem-faith6.html#exercises-chem-faith6-5",
   "type": "Exercise",
-  "number": "1.6.4",
+  "number": "1.7.4",
   "title": "",
   "body": "  The vibration of a string on a violin      Energy     "
 },
 {
-  "id": "exercises-chem-faith5-6",
+  "id": "exercises-chem-faith6-6",
   "level": "2",
-  "url": "sec-chem-faith5.html#exercises-chem-faith5-6",
+  "url": "sec-chem-faith6.html#exercises-chem-faith6-6",
   "type": "Exercise",
-  "number": "1.6.5",
+  "number": "1.7.5",
   "title": "",
   "body": "  A string on a violin      Matter     "
 },
 {
-  "id": "exercises-chem-faith5-7",
+  "id": "exercises-chem-faith6-7",
   "level": "2",
-  "url": "sec-chem-faith5.html#exercises-chem-faith5-7",
+  "url": "sec-chem-faith6.html#exercises-chem-faith6-7",
   "type": "Exercise",
-  "number": "1.6.6",
+  "number": "1.7.6",
   "title": "",
   "body": "  What are your career goals (discuss this with your group)? How might the knowledge of chemistry help you in your career?      Answers may vary     "
 },
 {
-  "id": "exercises-chem-faith5-8",
+  "id": "exercises-chem-faith6-8",
   "level": "2",
-  "url": "sec-chem-faith5.html#exercises-chem-faith5-8",
+  "url": "sec-chem-faith6.html#exercises-chem-faith6-8",
   "type": "Exercise",
-  "number": "1.6.7",
+  "number": "1.7.7",
   "title": "",
   "body": "  Even if you never directly use the knowledge from this course in your profession, does this course still have value to you? Is knowledge without purpose worthless?      Answers may vary for the question about the personal value of this course. Knowledge about creation contains knowledge of God. Knowing God is obviously good, so pursuing any knowledge of creation has inherent goodness.     "
 },
