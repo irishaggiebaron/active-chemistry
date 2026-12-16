@@ -5,14 +5,22 @@
 	<title>Mass-mass relationships in chemical reactions</title>
 
 	<p>
+		In a chemical reaction, it is often surprising to students that the mass of the
+reactants does not match up with the mass of the products. The law of conservation of
+mass states that the total mass of all of the reactants must equal the mass of all of the
+products, but the masses of individual reactants or products often differ. For instance, in
+the reaction <m>2H_2 \text{(g)} + O_2\text{(g)} \rightarrow 2H_2O\text{(g)}</m> if we start with 2 grams of hydrogen gas (and excess
 		oxygen gas), we don’t get a mass of <m>2\ \text{grams}</m> of water; we get about <m>18\ \text{grams}</m> of
-		water!
-		Don’t the coefficients from the balanced reaction mean that for every <m>2\ \text{grams}</m>
+		water!</p>
+		<p>
+		Don't the coefficients from the balanced reaction mean that for every <m>2\ \text{grams}</m>
 		of hydrogen gas, we should get <m>2\ \text{grams}</m> of water?!
-		No.
-		The coefficients only apply when we’re counting things (numbers of molecules
-		or moles of molecules); they do NOT apply to mass.
-		Why not?
+		<em>NO!
+		</em>
+			The coefficients only apply when we're counting things (numbers of molecules
+			or moles of molecules); they do NOT apply to mass.
+			<em>Why not?
+		</em>
 		The reason is that different molecules have different masses.
 		We can illustrate this with a relatable example:
 	</p>
@@ -31,7 +39,7 @@
 		The previous section allows us to determine the number of moles of product
 		that can be produced in a chemical reaction if we are given the number of
 		moles of reactants.
-		In a laboratory setting, we don’t have any tool that allows us to measure the
+		In a laboratory setting, we don't have any tool that allows us to measure the
 		number of moles of a reactant directly.
 		Instead, we are able to determine the amount of reactants and products by
 		measuring their mass.
@@ -53,7 +61,7 @@
 	</image>
 	</assemblage>
 	<exercises>
-		<title>Exercise 3</title>
+		<title>Exercises</title>
 
 		<exercise>
 			<statement>
