@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="465" viewBox="0 0 1500 465" role="img" aria-labelledby="title desc">
+  <title id="title">Mass-to-mass stoichiometry conversion flowchart</title>
+  <desc id="desc">Mass of chemical A converts to moles of chemical A using its molar mass. Moles of chemical A convert to moles of chemical B using the balanced chemical equation and mole-to-mole conversion factor. Moles of chemical B convert to mass of chemical B using its molar mass. All conversions are reversible.</desc>
+  <defs>
+    <linearGradient id="orange" x1="0" x2="0" y1="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#FFDBA5"/>
+      <stop offset="1" stop-color="#FFC77B"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" x2="0" y1="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#D2EDFF"/>
+      <stop offset="1" stop-color="#A9D8F7"/>
+    </linearGradient>
+    <marker id="smallArrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" viewBox="0 0 9 9">
+      <path d="M0 0 9 4.5 0 9Z" fill="#0B69AE"/>
+    </marker>
+    <style>
+      .mass {fill:url(#orange);stroke:#D66B0B;stroke-width:4}
+      .moles {fill:url(#blue);stroke:#0695DC;stroke-width:4}
+      .nodeText {font-family:Arial,Helvetica,sans-serif;font-size:39px;font-weight:700;fill:#17202A;text-anchor:middle}
+      .label {font-family:Arial,Helvetica,sans-serif;font-size:29px;font-weight:500;fill:#17202A;text-anchor:middle}
+      .leader {fill:none;stroke:#0B69AE;stroke-width:3.3;marker-end:url(#smallArrow)}
+      .arrow {fill:#0B69AE}
+    </style>
+  </defs>
+  <rect width="1500" height="465" fill="#FFFFFF"/>
+  <!-- Conversion factors -->
+  <g class="label">
+    <text x="395" y="115"><tspan x="395">Molar mass of</tspan><tspan x="395" dy="35">chemical A</tspan></text>
+    <text x="750" y="45"><tspan x="750">Balanced chemical</tspan><tspan x="750" dy="35">equation and</tspan><tspan x="750" dy="35">mole-to-mole</tspan><tspan x="750" dy="35">conversion factor</tspan></text>
+    <text x="1105" y="115"><tspan x="1105">Molar mass of</tspan><tspan x="1105" dy="35">chemical B</tspan></text>
+  </g>
+  <g class="leader">
+    <path d="M395 166V280"/>
+    <path d="M750 166V280"/>
+    <path d="M1105 166V280"/>
+  </g>
+  <!-- Mass and mole boxes -->
+  <rect class="mass" x="38" y="250" width="302" height="155" rx="18"/>
+  <rect class="moles" x="450" y="250" width="245" height="155" rx="18"/>
+  <rect class="moles" x="805" y="250" width="245" height="155" rx="18"/>
+  <rect class="mass" x="1160" y="250" width="302" height="155" rx="18"/>
+  <g class="nodeText">
+    <text x="189" y="315"><tspan x="189">Mass of</tspan><tspan x="189" dy="47">chemical A</tspan></text>
+    <text x="572.5" y="315"><tspan x="572.5">Moles of</tspan><tspan x="572.5" dy="47">chemical A</tspan></text>
+    <text x="927.5" y="315"><tspan x="927.5">Moles of</tspan><tspan x="927.5" dy="47">chemical B</tspan></text>
+    <text x="1311" y="315"><tspan x="1311">Mass of</tspan><tspan x="1311" dy="47">chemical B</tspan></text>
+  </g>
+  <!-- Reversible horizontal conversions -->
+  <g class="arrow">
+    <path d="M340 327.5 366 301.5V315H424V301.5L450 327.5 424 353.5V340H366V353.5Z"/>
+    <path d="M695 327.5 721 301.5V315H779V301.5L805 327.5 779 353.5V340H721V353.5Z"/>
+    <path d="M1050 327.5 1076 301.5V315H1134V301.5L1160 327.5 1134 353.5V340H1076V353.5Z"/>
+  </g>
+</svg>

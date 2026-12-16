@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="790" viewBox="0 0 1500 790" role="img" aria-labelledby="title desc">
+  <title id="title">Stoichiometry conversion flowchart</title>
+  <desc id="desc">Moles of chemical A and chemical B are connected by the mole-to-mole conversion factor. Each chemical's moles can be converted to or from mass, solution molarity and volume, or gas pressure, volume, and temperature.</desc>
+  <defs>
+    <marker id="arrowhead" markerWidth="18" markerHeight="18" refX="9" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse" viewBox="0 0 10 10">
+      <path d="M0 0 10 5 0 10Z" fill="#21618C"/>
+    </marker>
+    <style>
+      .node { fill:#FFF4E9; stroke:#D66E2D; stroke-width:2.5; }
+      .core { fill:#BF591F; stroke:#A64B16; stroke-width:2.5; }
+      .node-text { font-family:"Arial","Helvetica",sans-serif; font-size:27px; font-weight:500; fill:#783606; text-anchor:middle; }
+      .core-text { fill:#FFFFFF; font-weight:700; }
+      .label { font-family:"Arial","Helvetica",sans-serif; font-size:23px; font-weight:500; fill:#29465B; text-anchor:middle; }
+      .arrow { fill:none; stroke:#21618C; stroke-width:5.5; stroke-linecap:round; marker-start:url(#arrowhead); marker-end:url(#arrowhead); }
+    </style>
+  </defs>
+  <rect width="1500" height="790" fill="#FFFFFF"/>
+
+  <!-- Solution quantities -->
+  <rect class="node" x="445" y="36" width="260" height="148" rx="18"/>
+  <text class="node-text" x="575" y="83">
+    <tspan x="575">Molarity and/or</tspan>
+    <tspan x="575" dy="33">volume of</tspan>
+    <tspan x="575" dy="33">chemical A</tspan>
+  </text>
+  <rect class="node" x="795" y="36" width="260" height="148" rx="18"/>
+  <text class="node-text" x="925" y="83">
+    <tspan x="925">Molarity and/or</tspan>
+    <tspan x="925" dy="33">volume of</tspan>
+    <tspan x="925" dy="33">chemical B</tspan>
+  </text>
+
+  <!-- Bidirectional conversions -->
+  <g class="arrow">
+    <path d="M575 199 V307"/>
+    <path d="M925 199 V307"/>
+    <path d="M315 384 H432"/>
+    <path d="M718 384 H782"/>
+    <path d="M1068 384 H1185"/>
+    <path d="M575 463 V574"/>
+    <path d="M925 463 V574"/>
+  </g>
+
+  <!-- Fine leaders associate each horizontal conversion label with its arrow. -->
+  <g fill="none" stroke="#8BA9BD" stroke-width="1.8" stroke-linecap="round">
+    <path d="M373.5 300 V363"/>
+    <path d="M750 300 V363"/>
+    <path d="M1126.5 300 V363"/>
+  </g>
+
+  <!-- Conversion labels -->
+  <g class="label">
+    <text x="373.5" y="260"><tspan x="373.5">Molar mass of</tspan><tspan x="373.5" dy="28">chemical A</tspan></text>
+    <text x="750" y="260"><tspan x="750">Mole-to-mole</tspan><tspan x="750" dy="28">conversion factor</tspan></text>
+    <text x="1126.5" y="260"><tspan x="1126.5">Molar mass of</tspan><tspan x="1126.5" dy="28">chemical B</tspan></text>
+    <text x="434" y="511"><tspan x="434">Ideal gas law or</tspan><tspan x="434" dy="28">molar volume</tspan></text>
+    <text x="1066" y="511"><tspan x="1066">Ideal gas law or</tspan><tspan x="1066" dy="28">molar volume</tspan></text>
+  </g>
+
+  <!-- Main mass-to-mass conversion pathway -->
+  <rect class="node" x="42" y="321" width="260" height="126" rx="18"/>
+  <text class="node-text" x="172" y="374"><tspan x="172">Mass of</tspan><tspan x="172" dy="34">chemical A</tspan></text>
+  <rect class="core" x="445" y="321" width="260" height="126" rx="18"/>
+  <text class="node-text core-text" x="575" y="374"><tspan x="575">Moles of</tspan><tspan x="575" dy="34">chemical A</tspan></text>
+  <rect class="core" x="795" y="321" width="260" height="126" rx="18"/>
+  <text class="node-text core-text" x="925" y="374"><tspan x="925">Moles of</tspan><tspan x="925" dy="34">chemical B</tspan></text>
+  <rect class="node" x="1198" y="321" width="260" height="126" rx="18"/>
+  <text class="node-text" x="1328" y="374"><tspan x="1328">Mass of</tspan><tspan x="1328" dy="34">chemical B</tspan></text>
+
+  <!-- Gas quantities -->
+  <rect class="node" x="445" y="588" width="260" height="165" rx="18"/>
+  <text class="node-text" x="575" y="643"><tspan x="575">Pressure, volume,</tspan><tspan x="575" dy="33">and temperature</tspan><tspan x="575" dy="33">of chemical A</tspan></text>
+  <rect class="node" x="795" y="588" width="260" height="165" rx="18"/>
+  <text class="node-text" x="925" y="643"><tspan x="925">Pressure, volume,</tspan><tspan x="925" dy="33">and temperature</tspan><tspan x="925" dy="33">of chemical B</tspan></text>
+</svg>
